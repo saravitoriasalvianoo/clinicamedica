@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef6f7;
+    margin: 0;
+}
+header {
+    background-color: #9d2a84;
+    padding: 20px;
+}
+#titulo-clinica {
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+.bemvindo {
+    text-align: center;
+    margin: 20px;
+    font-size: 18px;
+}
+section {
+    margin: 20px;
+}
+.servico {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 5px solid #9d2a95;
+}
+.medico {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 5px solid #943885;
+}
+#aviso {
+    background-color: #660644;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.depoimento {
+    background-color: white;
+    padding: 10px;
+    margin: 10px 20px;
+    border-radius: 8px;
+    font-style: italic;
+    border-left: 4px solid #9d2a77;
+}
